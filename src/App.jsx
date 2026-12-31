@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import ToDoList from './ToDoList.jsx'
+import Welcome from './Welcome.jsx'
 
 function App() {  
   
@@ -9,8 +10,7 @@ function App() {
   return (
     <>
     <div>
-
-  <ToDoList/>
+      <Welcome name="hello " age={25}/>
     </div>
 
     </>
